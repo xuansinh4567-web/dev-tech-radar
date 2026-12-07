@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:11:57.290Z",
+  "updatedAt": "2026-12-07T18:17:14.701Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -56,6 +56,97 @@
       "title": "CodeV: Taming Video Generation via Agentic Coding",
       "source": "huggingface",
       "sentAt": "2026-12-07T18:11:57.290Z"
+    },
+    {
+      "url": "https://github.com/wrong-nebula/sculta",
+      "normalizedUrl": "https://github.com/wrong-nebula/sculta",
+      "title": "wrong-nebula/sculta",
+      "source": "github",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "normalizedUrl": "https://github.com/HKUDS/Game-Anything",
+      "title": "HKUDS/Game-Anything",
+      "source": "github",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://github.com/mxhm11cr/WSM",
+      "normalizedUrl": "https://github.com/mxhm11cr/WSM",
+      "title": "mxhm11cr/WSM",
+      "source": "github",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "normalizedUrl": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "source": "github",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://github.com/openai/mcpfs",
+      "normalizedUrl": "https://github.com/openai/mcpfs",
+      "title": "openai/mcpfs",
+      "source": "github",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "normalizedUrl": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "source": "hackernews",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "normalizedUrl": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
+      "title": "RCE Exploit in TeamViewer",
+      "source": "hackernews",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "normalizedUrl": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "source": "hackernews",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50795410",
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "source": "hackernews",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "normalizedUrl": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "source": "hackernews",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.35062",
+      "normalizedUrl": "https://huggingface.co/papers/2611.35062",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "source": "huggingface",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.07628",
+      "normalizedUrl": "https://huggingface.co/papers/2612.07628",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "source": "huggingface",
+      "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.03822",
+      "normalizedUrl": "https://huggingface.co/papers/2612.03822",
+      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+      "source": "huggingface",
+      "sentAt": "2026-12-07T18:17:14.701Z"
     }
   ]
 }
