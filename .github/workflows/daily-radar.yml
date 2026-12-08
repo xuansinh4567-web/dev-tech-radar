@@ -2,8 +2,9 @@ name: Daily Dev Tech Radar
 
 on:
   schedule:
-    # 05:50 UTC = 12:50 trưa giờ Việt Nam (UTC+7) mỗi ngày
-    - cron: '0 17 * * *'
+    # 17:07 UTC = 00:07 giờ Việt Nam (UTC+7) mỗi ngày.
+    # Tránh phút :00 vì GitHub hay trễ hoặc bỏ qua các lịch chạy đúng đầu giờ.
+    - cron: '7 17 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
