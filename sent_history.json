@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:17:14.701Z",
+  "updatedAt": "2026-12-08T11:47:55.368Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -147,6 +147,97 @@
       "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
       "source": "huggingface",
       "sentAt": "2026-12-07T18:17:14.701Z"
+    },
+    {
+      "url": "https://github.com/sai2fast/zword",
+      "normalizedUrl": "https://github.com/sai2fast/zword",
+      "title": "sai2fast/zword",
+      "source": "github",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "normalizedUrl": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "title": "onuncapca1973/patchmind-free-api-for-blender",
+      "source": "github",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "normalizedUrl": "https://github.com/liebridunin1973/meshmuse",
+      "title": "liebridunin1973/meshmuse",
+      "source": "github",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://github.com/xikhar/pixelcore",
+      "normalizedUrl": "https://github.com/xikhar/pixelcore",
+      "title": "xikhar/pixelcore",
+      "source": "github",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://github.com/luka0x12/Lyra",
+      "normalizedUrl": "https://github.com/luka0x12/Lyra",
+      "title": "luka0x12/Lyra",
+      "source": "github",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "source": "hackernews",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50797973",
+      "title": "Ask HN: Is learning a waste of time?",
+      "source": "hackernews",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "normalizedUrl": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "source": "hackernews",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "normalizedUrl": "https://fig.blue/posts/they-are-vibecoding-in-the-field",
+      "title": "They are vibecoding in the field",
+      "source": "hackernews",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "normalizedUrl": "https://www.int08h.com/post/p-256-obituary",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "source": "hackernews",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.05429",
+      "normalizedUrl": "https://huggingface.co/papers/2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "source": "huggingface",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11222",
+      "normalizedUrl": "https://huggingface.co/papers/2612.11222",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "source": "huggingface",
+      "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.05701",
+      "normalizedUrl": "https://huggingface.co/papers/2612.05701",
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "source": "huggingface",
+      "sentAt": "2026-12-08T11:47:55.368Z"
     }
   ]
 }
