@@ -3,7 +3,7 @@ name: Daily Dev Tech Radar
 on:
   schedule:
     # 05:50 UTC = 12:50 trưa giờ Việt Nam (UTC+7) mỗi ngày
-    - cron: '50 5 * * *'
+    - cron: '0 17 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
