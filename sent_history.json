@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:47:55.368Z",
+  "updatedAt": "2026-12-09T03:43:03.974Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -238,6 +238,97 @@
       "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
       "source": "huggingface",
       "sentAt": "2026-12-08T11:47:55.368Z"
+    },
+    {
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "normalizedUrl": "https://github.com/RitOnchain/awesome-claude-trading",
+      "title": "RitOnchain/awesome-claude-trading",
+      "source": "github",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+      "normalizedUrl": "https://github.com/bunnymarcus/nano-banana-3-api",
+      "title": "bunnymarcus/nano-banana-3-api",
+      "source": "github",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://github.com/DominikScholz/walzer",
+      "normalizedUrl": "https://github.com/DominikScholz/walzer",
+      "title": "DominikScholz/walzer",
+      "source": "github",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "normalizedUrl": "https://github.com/QwinkleTee/fastsh",
+      "title": "QwinkleTee/fastsh",
+      "source": "github",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "normalizedUrl": "https://github.com/datawhalechina/how-agentic",
+      "title": "datawhalechina/how-agentic",
+      "source": "github",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50805617",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "source": "hackernews",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "title": "Nano Banana 3",
+      "source": "hackernews",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "normalizedUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "source": "hackernews",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "normalizedUrl": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "source": "hackernews",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50808749",
+      "title": "Ask HN: I'm burned out",
+      "source": "hackernews",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.02290",
+      "normalizedUrl": "https://huggingface.co/papers/2612.02290",
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+      "source": "huggingface",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11712",
+      "normalizedUrl": "https://huggingface.co/papers/2612.11712",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "source": "huggingface",
+      "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.10884",
+      "normalizedUrl": "https://huggingface.co/papers/2612.10884",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "source": "huggingface",
+      "sentAt": "2026-12-09T03:43:03.974Z"
     }
   ]
 }
