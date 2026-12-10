@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:43:03.974Z",
+  "updatedAt": "2026-12-10T07:35:11.843Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -329,6 +329,97 @@
       "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
       "source": "huggingface",
       "sentAt": "2026-12-09T03:43:03.974Z"
+    },
+    {
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "normalizedUrl": "https://github.com/Misakago/langcore-live2d-studio",
+      "title": "Misakago/langcore-live2d-studio",
+      "source": "github",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+      "normalizedUrl": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+      "title": "fiendpelicanmarch/OllamaDesktop",
+      "source": "github",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://github.com/swarmbaserecord93/FreqtradeEnhanced",
+      "normalizedUrl": "https://github.com/swarmbaserecord93/FreqtradeEnhanced",
+      "title": "swarmbaserecord93/FreqtradeEnhanced",
+      "source": "github",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "normalizedUrl": "https://github.com/erkamyaman/sleepytoken",
+      "title": "erkamyaman/sleepytoken",
+      "source": "github",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "normalizedUrl": "https://github.com/Aditya1404Sal/wasmdroid",
+      "title": "Aditya1404Sal/wasmdroid",
+      "source": "github",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "normalizedUrl": "https://soghoian.net/blog/internet-needs-new-locks",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "normalizedUrl": "https://twitter.com/i/trending/2130681329087906197",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50822944",
+      "title": "Why are we taking AI executives seriously?",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "normalizedUrl": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://weightspacelabs.ai/theta/",
+      "normalizedUrl": "https://weightspacelabs.ai/theta",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.13820",
+      "normalizedUrl": "https://huggingface.co/papers/2612.13820",
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "source": "huggingface",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.09310",
+      "normalizedUrl": "https://huggingface.co/papers/2612.09310",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "source": "huggingface",
+      "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.00978",
+      "normalizedUrl": "https://huggingface.co/papers/2612.00978",
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "source": "huggingface",
+      "sentAt": "2026-12-10T07:35:11.843Z"
     }
   ]
 }
