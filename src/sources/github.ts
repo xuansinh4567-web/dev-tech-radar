@@ -55,7 +55,7 @@ export function createGitHubSource(githubToken?: string): NewsSource {
     id: 'github',
     label: 'GitHub Trending (AI, Web Dev, DevTools)',
     emoji: '🐙',
-    maxItems: 5,
+    maxItems: 4,
 
     async fetchCandidates(): Promise<NewsItemCandidate[]> {
       const nowMs = Date.now();

@@ -4,6 +4,7 @@ import { logger } from '../utils/logger.js';
 import { githubSource } from './github.js';
 import { hackerNewsSource } from './hackernews.js';
 import { huggingFaceSource } from './huggingface.js';
+import { officialBlogsSource } from './official-blogs.js';
 import { redditSource } from './reddit.js';
 
 /**
@@ -13,6 +14,7 @@ import { redditSource } from './reddit.js';
  */
 export const ALL_SOURCES: NewsSource[] = [
   githubSource,
+  officialBlogsSource,
   hackerNewsSource,
   huggingFaceSource,
   redditSource,

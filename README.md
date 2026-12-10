@@ -7,10 +7,11 @@
 ## ✨ Tính năng chính
 
 1. **Thu thập đa nguồn đầu nguồn (miễn phí, không cần trả phí API):**
-   - 🐙 **GitHub Trending (Search API):** Top 5 repository mới tạo trong 7 ngày gần nhất có tốc độ tăng sao nhanh nhất thuộc chủ đề **AI, Web Dev, DevTools**.
-   - 🟧 **Hacker News API:** Top 5 bài viết nổi bật trong 24h với điểm số **> 150** (tự động fallback sang Firebase HN API nếu Algolia gặp sự cố).
+   - 🐙 **GitHub Trending (Search API):** Top 4 repository mới tạo trong 7 ngày gần nhất có tốc độ tăng sao nhanh nhất thuộc chủ đề **AI, Web Dev, DevTools**.
+   - 🏛️ **Blog Công nghệ & AI Chính chủ (RSS/Atom):** Top 4 bài công bố mới nhất từ **Google Developers, Google AI, OpenAI, GitHub Changelog, Vercel** (giúp bắt kịp các đợt ra mắt công cụ/skill mới như `DESIGN.md`, `ADK`, `MCP`...).
+   - 🟧 **Hacker News API:** Top 4 bài viết nổi bật trong 24h với điểm số **> 150** (tự động fallback sang Firebase HN API nếu Algolia gặp sự cố).
    - 🤗 **Hugging Face Daily Papers:** Top 3 bài báo / model AI nổi bật nhất theo lượt upvote trong ngày.
-   - 👽 **Reddit (`r/LocalLLaMA` & `r/programming`):** Top 3 bài viết nổi bật mỗi subreddit (ưu tiên JSON API và tự fallback sang Atom RSS).
+   - 👽 **Reddit (`r/LocalLLaMA` & `r/programming`):** Top 2 bài viết nổi bật mỗi subreddit (ưu tiên JSON API và tự fallback sang Atom RSS).
 2. **Chống trùng lặp (`sent_history.json`):** Tự động chuẩn hóa URL (bỏ tham số `utm_*`, dấu `/` cuối) và lưu lịch sử ngay trong repository để không bao giờ gửi lại tin cũ.
 3. **Tóm tắt chuẩn Dev bằng tiếng Việt (Gemini API):** Chia theo từng nguồn, mỗi tin gồm đúng 3 phần: Tên/Tiêu đề kèm link gốc, *Nó là gì?*, *Tại sao hot / Ứng dụng cho dev?*.
 4. **An toàn với Telegram HTML & Tự động chia tin nhắn:** Escape đầy đủ ký tự đặc biệt (`&`, `<`, `>`, `"`) và tự động tách thông minh thành nhiều phần khi bản tin vượt quá giới hạn `4096` ký tự.
@@ -34,6 +35,7 @@ dev-tech-radar/
 │   ├── sources/
 │   │   ├── index.ts              # Registry nguồn tin & xử lý lỗi cô lập từng nguồn
 │   │   ├── github.ts             # GitHub Search API (AI / Web Dev / DevTools)
+│   │   ├── official-blogs.ts     # RSS/Atom chính chủ (Google, OpenAI, GitHub, Vercel)
 │   │   ├── hackernews.ts         # HN Algolia + Firebase fallback
 │   │   ├── huggingface.ts        # Hugging Face Daily Papers & Trending Models
 │   │   └── reddit.ts             # Reddit JSON + Atom RSS fallback

@@ -9,6 +9,7 @@ import {
   TELEGRAM_MAX_MESSAGE_LENGTH,
 } from '../src/notifiers/telegram.js';
 import { collectAllNews, type SourceSection } from '../src/sources/index.js';
+import { parseFeedXml } from '../src/sources/official-blogs.js';
 import { parseRedditAtomRss } from '../src/sources/reddit.js';
 import { filterNewItems, normalizeUrl } from '../src/storage/history.js';
 import { isAuthOrInvalidKeyError, parseGeminiJson } from '../src/summarizer/gemini.js';
@@ -273,5 +274,62 @@ describe('Auth error detection, network error wrapping & .env override', () => {
     );
     expect(fenced.headline).toBe('Fenced');
     expect(fenced.items[0]?.id).toBe('hn-1');
+  });
+});
+
+describe('Official tech blog XML parser', () => {
+  it('parses RSS 2.0 items with CDATA and pubDate (OpenAI / GitHub style)', () => {
+    const rss = `<?xml version="1.0" encoding="UTF-8"?>
+      <rss version="2.0"><channel>
+        <item>
+          <title><![CDATA[Introducing DESIGN.md & Stitch Skills]]></title>
+          <link>https://openai.com/index/example-post</link>
+          <description><![CDATA[<p>Build reliable agents with <b>structured specs</b>.</p>]]></description>
+          <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
+        </item>
+      </channel></rss>`;
+
+    const items = parseFeedXml(rss, 'OpenAI');
+    expect(items).toHaveLength(1);
+    expect(items[0]?.title).toBe('Introducing DESIGN.md & Stitch Skills');
+    expect(items[0]?.url).toBe('https://openai.com/index/example-post');
+    expect(items[0]?.description).toBe('Build reliable agents with structured specs.');
+    expect(items[0]?.publishedAt).toBe('2026-12-09T18:00:00.000Z');
+    expect(items[0]?.metrics).toBe('OpenAI • 10/12');
+  });
+
+  it('parses Atom entries with link href, updated, and XHTML content (Vercel style)', () => {
+    const atom = `<?xml version="1.0" encoding="UTF-8"?>
+      <feed xmlns="http://www.w3.org/2005/Atom">
+        <entry>
+          <title>Vercel Board now supports MCP Events</title>
+          <link href="https://vercel.com/changelog/mcp-events" />
+          <updated>2026-12-09T22:12:00.000Z</updated>
+          <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><p>Agents can subscribe via MCP.</p></div></content>
+        </entry>
+      </feed>`;
+
+    const items = parseFeedXml(atom, 'Vercel');
+    expect(items).toHaveLength(1);
+    expect(items[0]?.title).toBe('Vercel Board now supports MCP Events');
+    expect(items[0]?.url).toBe('https://vercel.com/changelog/mcp-events');
+    expect(items[0]?.description).toBe('Agents can subscribe via MCP.');
+    expect(items[0]?.publishedAt).toBe('2026-12-09T22:12:00.000Z');
+  });
+
+  it('parses RSS 2.0 items without pubDate (Google Developers style)', () => {
+    const rss = `<?xml version="1.0" encoding="utf-8"?>
+      <rss version="2.0"><channel>
+        <item>
+          <title>Announcing ADK for Kotlin 2.0</title>
+          <link>https://developers.googleblog.com/adk-kotlin-2/</link>
+          <description>Graph-based workflow orchestration for JVM.</description>
+        </item>
+      </channel></rss>`;
+
+    const items = parseFeedXml(rss, 'Google Developers');
+    expect(items).toHaveLength(1);
+    expect(items[0]?.publishedAt).toBeUndefined();
+    expect(items[0]?.metrics).toBe('Google Developers • Mới nhất');
   });
 });

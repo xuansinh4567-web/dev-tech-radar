@@ -104,7 +104,7 @@ export const hackerNewsSource: NewsSource = {
   id: 'hackernews',
   label: 'Hacker News nổi bật (>150 điểm)',
   emoji: '🟧',
-  maxItems: 5,
+  maxItems: 4,
 
   async fetchCandidates(): Promise<NewsItemCandidate[]> {
     const sinceUnixSeconds = Math.floor((Date.now() - 86_400_000) / 1000);

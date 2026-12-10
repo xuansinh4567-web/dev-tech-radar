@@ -25,7 +25,7 @@ interface RedditListingResponse {
 }
 
 const DEFAULT_SUBREDDITS = ['LocalLLaMA', 'programming'] as const;
-const MAX_PER_SUBREDDIT = 3;
+const MAX_PER_SUBREDDIT = 2;
 
 function decodeXmlEntities(input: string): string {
   return input
@@ -124,7 +124,7 @@ async function fetchSubreddit(subreddit: string): Promise<NewsItemCandidate[]> {
       });
   } catch (jsonErr) {
     // Fallback to Reddit Atom RSS if JSON endpoint is blocked (403/429) or fails to parse
-    const rssUrl = `https://www.reddit.com/r/${subreddit}/top/.rss?t=day&limit=15`;
+    const rssUrl = `https://www.reddit.com/r/${subreddit}/top.rss?t=day&limit=15`;
     try {
       const xml = await fetchText(rssUrl, {
         headers: {
