@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:35:11.843Z",
+  "updatedAt": "2026-12-10T14:39:25.511Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -420,6 +420,111 @@
       "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
       "source": "huggingface",
       "sentAt": "2026-12-10T07:35:11.843Z"
+    },
+    {
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "normalizedUrl": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "title": "maobao-ai/banana3-25d-parallax",
+      "source": "github",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "normalizedUrl": "https://github.com/BilibiliSponsorBlock/plugin",
+      "title": "BilibiliSponsorBlock/plugin",
+      "source": "github",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "normalizedUrl": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "title": "EL4CTEO/rust-blender-mcp",
+      "source": "github",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://github.com/bruceblay/materia-ui",
+      "normalizedUrl": "https://github.com/bruceblay/materia-ui",
+      "title": "bruceblay/materia-ui",
+      "source": "github",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "normalizedUrl": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "source": "official-blogs",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "source": "official-blogs",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "normalizedUrl": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "Honoring human rights defenders",
+      "source": "official-blogs",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "source": "official-blogs",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "normalizedUrl": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "normalizedUrl": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "normalizedUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "normalizedUrl": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "source": "hackernews",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11463",
+      "normalizedUrl": "https://huggingface.co/papers/2612.11463",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "source": "huggingface",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11844",
+      "normalizedUrl": "https://huggingface.co/papers/2612.11844",
+      "title": "Coding2Anything",
+      "source": "huggingface",
+      "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15097",
+      "normalizedUrl": "https://huggingface.co/papers/2612.15097",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "source": "huggingface",
+      "sentAt": "2026-12-10T14:39:25.511Z"
     }
   ]
 }
