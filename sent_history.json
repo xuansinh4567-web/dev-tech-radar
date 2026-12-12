@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:39:25.511Z",
+  "updatedAt": "2026-12-12T09:29:10.666Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -525,6 +525,111 @@
       "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
       "source": "huggingface",
       "sentAt": "2026-12-10T14:39:25.511Z"
+    },
+    {
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "normalizedUrl": "https://github.com/51bodila/all-uncensored-ai",
+      "title": "51bodila/all-uncensored-ai",
+      "source": "github",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://github.com/larpcity/larp",
+      "normalizedUrl": "https://github.com/larpcity/larp",
+      "title": "larpcity/larp",
+      "source": "github",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "normalizedUrl": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "title": "RitOnchain/awesome-free-ai-apis",
+      "source": "github",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "normalizedUrl": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "title": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "source": "github",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "normalizedUrl": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "source": "official-blogs",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "source": "official-blogs",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "normalizedUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "official-blogs",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "source": "official-blogs",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "normalizedUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "source": "hackernews",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "normalizedUrl": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
+      "title": "Stop the STOP CSAM Act",
+      "source": "hackernews",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "normalizedUrl": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "source": "hackernews",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "normalizedUrl": "https://twitter.com/jcenters/status/2131159012800626885",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "source": "hackernews",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.17181",
+      "normalizedUrl": "https://huggingface.co/papers/2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "source": "huggingface",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.14777",
+      "normalizedUrl": "https://huggingface.co/papers/2612.14777",
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "source": "huggingface",
+      "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.17246",
+      "normalizedUrl": "https://huggingface.co/papers/2612.17246",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "source": "huggingface",
+      "sentAt": "2026-12-12T09:29:10.666Z"
     }
   ]
 }
