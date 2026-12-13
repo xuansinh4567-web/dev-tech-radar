@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:29:10.666Z",
+  "updatedAt": "2026-12-13T07:32:02.266Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -630,6 +630,111 @@
       "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
       "source": "huggingface",
       "sentAt": "2026-12-12T09:29:10.666Z"
+    },
+    {
+      "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "normalizedUrl": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "title": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "source": "github",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://github.com/anomalyco/blood",
+      "normalizedUrl": "https://github.com/anomalyco/blood",
+      "title": "anomalyco/blood",
+      "source": "github",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "normalizedUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "source": "github",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://github.com/anomalyco/tear",
+      "normalizedUrl": "https://github.com/anomalyco/tear",
+      "title": "anomalyco/tear",
+      "source": "github",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "normalizedUrl": "https://developers.googleblog.com/whats-new-in-tensorflow-222",
+      "title": "What's new in TensorFlow 2.22",
+      "source": "official-blogs",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit",
+      "title": "Bringing a Google quantum computer to MIT’s campus",
+      "source": "official-blogs",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "normalizedUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "official-blogs",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "title": "Decision models in GitHub Copilot",
+      "source": "official-blogs",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "normalizedUrl": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "The abc conjecture [pdf]",
+      "source": "hackernews",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "normalizedUrl": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "title": "Apple Store subscription trial sign-ups",
+      "source": "hackernews",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "normalizedUrl": "https://science.caseyhandmer.com/alzheimers",
+      "title": "I found re-used images in Alzheimer's papers",
+      "source": "hackernews",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "source": "hackernews",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15631",
+      "normalizedUrl": "https://huggingface.co/papers/2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "source": "huggingface",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.17172",
+      "normalizedUrl": "https://huggingface.co/papers/2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "source": "huggingface",
+      "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15464",
+      "normalizedUrl": "https://huggingface.co/papers/2612.15464",
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "source": "huggingface",
+      "sentAt": "2026-12-13T07:32:02.266Z"
     }
   ]
 }
