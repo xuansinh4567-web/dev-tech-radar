@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:32:02.266Z",
+  "updatedAt": "2026-12-14T07:48:14.025Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -735,6 +735,111 @@
       "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
       "source": "huggingface",
       "sentAt": "2026-12-13T07:32:02.266Z"
+    },
+    {
+      "url": "https://github.com/anshpay/simbox",
+      "normalizedUrl": "https://github.com/anshpay/simbox",
+      "title": "anshpay/simbox",
+      "source": "github",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "normalizedUrl": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "title": "51bodila/awesome-chatgpt-trading",
+      "source": "github",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "normalizedUrl": "https://github.com/lovisdotio/cloud-lab",
+      "title": "lovisdotio/cloud-lab",
+      "source": "github",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "normalizedUrl": "https://github.com/ShintoKosei/Opusetta",
+      "title": "ShintoKosei/Opusetta",
+      "source": "github",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "normalizedUrl": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Investing in San Francisco",
+      "source": "official-blogs",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "source": "official-blogs",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "normalizedUrl": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+      "source": "official-blogs",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://openai.com/policies/au-privacy-information",
+      "normalizedUrl": "https://openai.com/policies/au-privacy-information",
+      "title": "Additional privacy information for Australian users",
+      "source": "official-blogs",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "normalizedUrl": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
+      "title": "First steps on a new server",
+      "source": "hackernews",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "normalizedUrl": "https://gravitylinux.org/blog/m4-release",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "hackernews",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "normalizedUrl": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "source": "hackernews",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "normalizedUrl": "https://www.adriankrebs.ch/blog/white-christmas",
+      "title": "Disappearing White Christmas",
+      "source": "hackernews",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.18627",
+      "normalizedUrl": "https://huggingface.co/papers/2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "source": "huggingface",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16318",
+      "normalizedUrl": "https://huggingface.co/papers/2612.16318",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "source": "huggingface",
+      "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.17072",
+      "normalizedUrl": "https://huggingface.co/papers/2612.17072",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "source": "huggingface",
+      "sentAt": "2026-12-14T07:48:14.025Z"
     }
   ]
 }
