@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:48:14.025Z",
+  "updatedAt": "2026-12-15T13:52:14.676Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -840,6 +840,111 @@
       "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
       "source": "huggingface",
       "sentAt": "2026-12-14T07:48:14.025Z"
+    },
+    {
+      "url": "https://github.com/walidboulanouar/freefall",
+      "normalizedUrl": "https://github.com/walidboulanouar/freefall",
+      "title": "walidboulanouar/freefall",
+      "source": "github",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://github.com/saadkamal/opensky",
+      "normalizedUrl": "https://github.com/saadkamal/opensky",
+      "title": "saadkamal/opensky",
+      "source": "github",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "normalizedUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "title": "cayden970207/nb3-pixel-character-craft",
+      "source": "github",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://github.com/bharinosha/portfolio-analysis",
+      "normalizedUrl": "https://github.com/bharinosha/portfolio-analysis",
+      "title": "bharinosha/portfolio-analysis",
+      "source": "github",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "normalizedUrl": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "source": "official-blogs",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "normalizedUrl": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "source": "official-blogs",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "source": "official-blogs",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "normalizedUrl": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "title": "Vercel Agent can now clean up Vercel Flags",
+      "source": "official-blogs",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive/",
+      "normalizedUrl": "https://openai.com/index/meet-skydive",
+      "title": "Skydive",
+      "source": "hackernews",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "normalizedUrl": "https://arm.jonpalmisc.com/?date=20261214",
+      "title": "Permission received from Arm to keep running this site",
+      "source": "hackernews",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "normalizedUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "hackernews",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50890747",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "source": "hackernews",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.18501",
+      "normalizedUrl": "https://huggingface.co/papers/2612.18501",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "source": "huggingface",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.19038",
+      "normalizedUrl": "https://huggingface.co/papers/2612.19038",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "source": "huggingface",
+      "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.21728",
+      "normalizedUrl": "https://huggingface.co/papers/2612.21728",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "source": "huggingface",
+      "sentAt": "2026-12-15T13:52:14.676Z"
     }
   ]
 }
