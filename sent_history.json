@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:52:14.676Z",
+  "updatedAt": "2026-12-16T15:47:01.884Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -945,6 +945,111 @@
       "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
       "source": "huggingface",
       "sentAt": "2026-12-15T13:52:14.676Z"
+    },
+    {
+      "url": "https://github.com/lymvista/DeskDive",
+      "normalizedUrl": "https://github.com/lymvista/DeskDive",
+      "title": "lymvista/DeskDive",
+      "source": "github",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://github.com/icodehq/icode-dive",
+      "normalizedUrl": "https://github.com/icodehq/icode-dive",
+      "title": "icodehq/icode-dive",
+      "source": "github",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://github.com/IdentityCop/car-negotiation-skill",
+      "normalizedUrl": "https://github.com/IdentityCop/car-negotiation-skill",
+      "title": "IdentityCop/car-negotiation-skill",
+      "source": "github",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://github.com/ds-kimi/keytremor",
+      "normalizedUrl": "https://github.com/ds-kimi/keytremor",
+      "title": "ds-kimi/keytremor",
+      "source": "github",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "normalizedUrl": "https://developers.googleblog.com/publish-more-apps-google-ai-studio",
+      "title": "Google AI Studio: Publish more, see your data, track usage",
+      "source": "official-blogs",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa",
+      "title": "Announcing the first research projects selected for REPLIQA",
+      "source": "official-blogs",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "normalizedUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "source": "official-blogs",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
+      "title": "Download GitHub Enterprise Server licenses with the REST API",
+      "source": "official-blogs",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://github.com/lostfnm/hotd0g",
+      "normalizedUrl": "https://github.com/lostfnm/hotd0g",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "source": "hackernews",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "normalizedUrl": "https://openintelligence.foundation/protect-open-models",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "source": "hackernews",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "normalizedUrl": "https://blog.comma.ai/openpilot1.0",
+      "title": "OpenPilot 1.0",
+      "source": "hackernews",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "normalizedUrl": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "source": "hackernews",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.22573",
+      "normalizedUrl": "https://huggingface.co/papers/2612.22573",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "source": "huggingface",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.22396",
+      "normalizedUrl": "https://huggingface.co/papers/2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "source": "huggingface",
+      "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.22951",
+      "normalizedUrl": "https://huggingface.co/papers/2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "source": "huggingface",
+      "sentAt": "2026-12-16T15:47:01.884Z"
     }
   ]
 }
