@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:47:01.884Z",
+  "updatedAt": "2026-12-17T00:00:55.328Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -1050,6 +1050,111 @@
       "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
       "source": "huggingface",
       "sentAt": "2026-12-16T15:47:01.884Z"
+    },
+    {
+      "url": "https://github.com/azakhary/humanoit",
+      "normalizedUrl": "https://github.com/azakhary/humanoit",
+      "title": "azakhary/humanoit",
+      "source": "github",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://github.com/future-agi/omega",
+      "normalizedUrl": "https://github.com/future-agi/omega",
+      "title": "future-agi/omega",
+      "source": "github",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "normalizedUrl": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "title": "zhenbai123/GPT-code-video-skills",
+      "source": "github",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "normalizedUrl": "https://github.com/warpdotdev/open-factory-spec",
+      "title": "warpdotdev/open-factory-spec",
+      "source": "github",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "normalizedUrl": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "source": "official-blogs",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "source": "official-blogs",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "normalizedUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "official-blogs",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "source": "official-blogs",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://annas-archive.gl/",
+      "normalizedUrl": "https://annas-archive.gl/",
+      "title": "The end of Anna's Archive",
+      "source": "hackernews",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "normalizedUrl": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "source": "hackernews",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": "Gemini Titanium",
+      "source": "hackernews",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "normalizedUrl": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "source": "hackernews",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11004",
+      "normalizedUrl": "https://huggingface.co/papers/2612.11004",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "source": "huggingface",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.21257",
+      "normalizedUrl": "https://huggingface.co/papers/2612.21257",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "source": "huggingface",
+      "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.24800",
+      "normalizedUrl": "https://huggingface.co/papers/2612.24800",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "source": "huggingface",
+      "sentAt": "2026-12-17T00:00:55.328Z"
     }
   ]
 }
