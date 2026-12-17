@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:00:55.328Z",
+  "updatedAt": "2026-12-17T21:59:54.208Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -1155,6 +1155,111 @@
       "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
       "source": "huggingface",
       "sentAt": "2026-12-17T00:00:55.328Z"
+    },
+    {
+      "url": "https://github.com/SirilLM/siri-llm",
+      "normalizedUrl": "https://github.com/SirilLM/siri-llm",
+      "title": "SirilLM/siri-llm",
+      "source": "github",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://github.com/xzx34/PaperDraw",
+      "normalizedUrl": "https://github.com/xzx34/PaperDraw",
+      "title": "xzx34/PaperDraw",
+      "source": "github",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://github.com/TiElixir/blender-anything",
+      "normalizedUrl": "https://github.com/TiElixir/blender-anything",
+      "title": "TiElixir/blender-anything",
+      "source": "github",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://github.com/nexu-io/opentv",
+      "normalizedUrl": "https://github.com/nexu-io/opentv",
+      "title": "nexu-io/opentv",
+      "source": "github",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "normalizedUrl": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a",
+      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "source": "official-blogs",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "source": "official-blogs",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://openai.com/index/global-post-election-report",
+      "normalizedUrl": "https://openai.com/index/global-post-election-report",
+      "title": "Global post-election report",
+      "source": "official-blogs",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "source": "official-blogs",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50927980",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "source": "hackernews",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50927814",
+      "title": "I don't want your Claude output",
+      "source": "hackernews",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "normalizedUrl": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "title": "Bill C-22's passage is a generational mistake",
+      "source": "hackernews",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "normalizedUrl": "https://windscribe.com/blog/windscribe-is-leaving-canada",
+      "title": "Windscribe Is Leaving Canada",
+      "source": "hackernews",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.21936",
+      "normalizedUrl": "https://huggingface.co/papers/2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "source": "huggingface",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11568",
+      "normalizedUrl": "https://huggingface.co/papers/2612.11568",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "source": "huggingface",
+      "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.25958",
+      "normalizedUrl": "https://huggingface.co/papers/2612.25958",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "source": "huggingface",
+      "sentAt": "2026-12-17T21:59:54.208Z"
     }
   ]
 }
