@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:59:54.208Z",
+  "updatedAt": "2026-12-18T21:53:53.083Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -1260,6 +1260,111 @@
       "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
       "source": "huggingface",
       "sentAt": "2026-12-17T21:59:54.208Z"
+    },
+    {
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "normalizedUrl": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "source": "github",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "normalizedUrl": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "title": "51bodila/101-percent-of-astra-6.3",
+      "source": "github",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "normalizedUrl": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "title": "arkanapatrick/AI-Waifu-Generator",
+      "source": "github",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "normalizedUrl": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "source": "github",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "normalizedUrl": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "source": "official-blogs",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "official-blogs",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "normalizedUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "official-blogs",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "source": "official-blogs",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "normalizedUrl": "https://murugappan.com/long-live-annas-archive",
+      "title": "Long Live Anna's Archive",
+      "source": "hackernews",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://meet.hn",
+      "normalizedUrl": "https://meet.hn/",
+      "title": "The Hacker News community in your city",
+      "source": "hackernews",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://enshittification.peng.ly/",
+      "normalizedUrl": "https://enshittification.peng.ly/",
+      "title": "Everything Is Shit Now",
+      "source": "hackernews",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "normalizedUrl": "https://github.com/jonathanmuller/NoModem",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "source": "hackernews",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.23279",
+      "normalizedUrl": "https://huggingface.co/papers/2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "source": "huggingface",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.28817",
+      "normalizedUrl": "https://huggingface.co/papers/2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "source": "huggingface",
+      "sentAt": "2026-12-18T21:53:53.083Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29160",
+      "normalizedUrl": "https://huggingface.co/papers/2612.29160",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "source": "huggingface",
+      "sentAt": "2026-12-18T21:53:53.083Z"
     }
   ]
 }
