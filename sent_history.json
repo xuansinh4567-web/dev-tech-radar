@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:12:48.322Z",
+  "updatedAt": "2026-12-20T21:32:35.218Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -1470,6 +1470,111 @@
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
       "source": "huggingface",
       "sentAt": "2026-12-19T21:12:48.322Z"
+    },
+    {
+      "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+      "normalizedUrl": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+      "title": "ChipBeeRegister/Lossless-Scaling-2026",
+      "source": "github",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://github.com/RitOnchain/opentick",
+      "normalizedUrl": "https://github.com/RitOnchain/opentick",
+      "title": "RitOnchain/opentick",
+      "source": "github",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "normalizedUrl": "https://github.com/Sudhendra/pretrain-index",
+      "title": "Sudhendra/pretrain-index",
+      "source": "github",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://github.com/LEXUGE/robotic",
+      "normalizedUrl": "https://github.com/LEXUGE/robotic",
+      "title": "LEXUGE/robotic",
+      "source": "github",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "normalizedUrl": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "source": "official-blogs",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "normalizedUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "official-blogs",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "title": "Gemini Helium in GitHub Copilot",
+      "source": "official-blogs",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "normalizedUrl": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "title": "Muse Glimmer 1.5 now available on AI Gateway",
+      "source": "official-blogs",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "normalizedUrl": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Don't pay Claude API rates",
+      "source": "hackernews",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "normalizedUrl": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "title": "It's already too late",
+      "source": "hackernews",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "normalizedUrl": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "source": "hackernews",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "normalizedUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "source": "hackernews",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29072",
+      "normalizedUrl": "https://huggingface.co/papers/2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "source": "huggingface",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29408",
+      "normalizedUrl": "https://huggingface.co/papers/2612.29408",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "source": "huggingface",
+      "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29005",
+      "normalizedUrl": "https://huggingface.co/papers/2612.29005",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "source": "huggingface",
+      "sentAt": "2026-12-20T21:32:35.218Z"
     }
   ]
 }
