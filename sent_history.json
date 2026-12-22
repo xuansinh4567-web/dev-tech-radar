@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:32:35.218Z",
+  "updatedAt": "2026-12-22T00:28:59.184Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -1575,6 +1575,111 @@
       "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
       "source": "huggingface",
       "sentAt": "2026-12-20T21:32:35.218Z"
+    },
+    {
+      "url": "https://github.com/whstudio123/ChipCell",
+      "normalizedUrl": "https://github.com/whstudio123/ChipCell",
+      "title": "whstudio123/ChipCell",
+      "source": "github",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "normalizedUrl": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "source": "github",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "normalizedUrl": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "source": "github",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "normalizedUrl": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "title": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "source": "github",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "normalizedUrl": "https://developers.googleblog.com/using-decision-models-with-a2ui",
+      "title": "Using decision models with A2UI",
+      "source": "official-blogs",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://openai.com/index/voyager",
+      "normalizedUrl": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "source": "official-blogs",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+      "title": "Email notification fixes on github.com",
+      "source": "official-blogs",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "normalizedUrl": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "title": "Vercel CI now supports Grok Origin repositories",
+      "source": "official-blogs",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "normalizedUrl": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "title": "Not a great way for paying back what you learned from others",
+      "source": "hackernews",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "normalizedUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "source": "hackernews",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "normalizedUrl": "https://simmsreeve.com/blog/lucky",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "source": "hackernews",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://pi.dev/roam",
+      "normalizedUrl": "https://pi.dev/roam",
+      "title": "Pi Roam",
+      "source": "hackernews",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.12272",
+      "normalizedUrl": "https://huggingface.co/papers/2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "source": "huggingface",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.31363",
+      "normalizedUrl": "https://huggingface.co/papers/2612.31363",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "source": "huggingface",
+      "sentAt": "2026-12-22T00:28:59.184Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.10994",
+      "normalizedUrl": "https://huggingface.co/papers/2612.10994",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "source": "huggingface",
+      "sentAt": "2026-12-22T00:28:59.184Z"
     }
   ]
 }
