@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:59:53.075Z",
+  "updatedAt": "2026-12-23T22:54:03.645Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -1785,6 +1785,111 @@
       "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
       "source": "huggingface",
       "sentAt": "2026-12-22T22:59:53.075Z"
+    },
+    {
+      "url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
+      "normalizedUrl": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
+      "title": "southforemancrack/Lossless-Scaling-Desktop",
+      "source": "github",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://github.com/PycKamil/skyfall",
+      "normalizedUrl": "https://github.com/PycKamil/skyfall",
+      "title": "PycKamil/skyfall",
+      "source": "github",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://github.com/madriztra/Madify",
+      "normalizedUrl": "https://github.com/madriztra/Madify",
+      "title": "madriztra/Madify",
+      "source": "github",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "normalizedUrl": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "title": "cicinauramaya/NemesIIS-Mitigation",
+      "source": "github",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "normalizedUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "source": "official-blogs",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://openai.com/index/animating-worlds",
+      "normalizedUrl": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "source": "official-blogs",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "source": "official-blogs",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "normalizedUrl": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "title": "MCP Observability now shows response sizes",
+      "source": "official-blogs",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51019938",
+      "title": "Tell HN: Claude is stopping my everything",
+      "source": "hackernews",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "normalizedUrl": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "title": "Clint Eastwood has died",
+      "source": "hackernews",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "source": "hackernews",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://eieio.games/shellvetica/",
+      "normalizedUrl": "https://eieio.games/shellvetica",
+      "title": "Shellvetica",
+      "source": "hackernews",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.36899",
+      "normalizedUrl": "https://huggingface.co/papers/2612.36899",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "source": "huggingface",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.35593",
+      "normalizedUrl": "https://huggingface.co/papers/2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "source": "huggingface",
+      "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.35514",
+      "normalizedUrl": "https://huggingface.co/papers/2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "source": "huggingface",
+      "sentAt": "2026-12-23T22:54:03.645Z"
     }
   ]
 }
