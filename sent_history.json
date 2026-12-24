@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:54:03.645Z",
+  "updatedAt": "2026-12-24T22:49:24.989Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -1890,6 +1890,111 @@
       "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
       "source": "huggingface",
       "sentAt": "2026-12-23T22:54:03.645Z"
+    },
+    {
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "normalizedUrl": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "title": "cvhris144/uncensored-ai-photo-video-generators",
+      "source": "github",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "normalizedUrl": "https://github.com/adaptyteam/paywall-expert",
+      "title": "adaptyteam/paywall-expert",
+      "source": "github",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://github.com/yetone/alma",
+      "normalizedUrl": "https://github.com/yetone/alma",
+      "title": "yetone/alma",
+      "source": "github",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "normalizedUrl": "https://github.com/zeeekh35k/deepseek-pojia",
+      "title": "zeeekh35k/deepseek-pojia",
+      "source": "github",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "normalizedUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "A Sonnet for Another Machine",
+      "source": "official-blogs",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "source": "official-blogs",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "normalizedUrl": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "source": "official-blogs",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "normalizedUrl": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "official-blogs",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "normalizedUrl": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "source": "hackernews",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "normalizedUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "hackernews",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51039205",
+      "title": "Tell HN: Merry Christmas",
+      "source": "hackernews",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "normalizedUrl": "https://www.fermionresearch.com/research/neutrino-2",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "source": "hackernews",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.39766",
+      "normalizedUrl": "https://huggingface.co/papers/2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "source": "huggingface",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.37536",
+      "normalizedUrl": "https://huggingface.co/papers/2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "source": "huggingface",
+      "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.37079",
+      "normalizedUrl": "https://huggingface.co/papers/2612.37079",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "source": "huggingface",
+      "sentAt": "2026-12-24T22:49:24.989Z"
     }
   ]
 }
