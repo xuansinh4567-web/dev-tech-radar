@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:49:24.989Z",
+  "updatedAt": "2026-12-25T22:48:46.659Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -1995,6 +1995,111 @@
       "title": "Parallelizing Flows for One-Pass Action Generation",
       "source": "huggingface",
       "sentAt": "2026-12-24T22:49:24.989Z"
+    },
+    {
+      "url": "https://github.com/graphviceroymodify/Lossless-Scaling-Desktop",
+      "normalizedUrl": "https://github.com/graphviceroymodify/Lossless-Scaling-Desktop",
+      "title": "graphviceroymodify/Lossless-Scaling-Desktop",
+      "source": "github",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://github.com/truezardfadilah/gta6-vodka-port",
+      "normalizedUrl": "https://github.com/truezardfadilah/gta6-vodka-port",
+      "title": "truezardfadilah/gta6-vodka-port",
+      "source": "github",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://github.com/Abomination81/magic-scraper",
+      "normalizedUrl": "https://github.com/Abomination81/magic-scraper",
+      "title": "Abomination81/magic-scraper",
+      "source": "github",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "normalizedUrl": "https://github.com/vunokfertoas/codex-jailbreak",
+      "title": "vunokfertoas/codex-jailbreak",
+      "source": "github",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "normalizedUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "official-blogs",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "source": "official-blogs",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "normalizedUrl": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "source": "official-blogs",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "normalizedUrl": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "official-blogs",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "normalizedUrl": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "source": "hackernews",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "normalizedUrl": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "source": "hackernews",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://grugbrain.dev/",
+      "normalizedUrl": "https://grugbrain.dev/",
+      "title": "The Grug Brained Developer (2022)",
+      "source": "hackernews",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "normalizedUrl": "https://freenet.org/about/news/freenet-1-0",
+      "title": "Freenet 1.0",
+      "source": "hackernews",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.41450",
+      "normalizedUrl": "https://huggingface.co/papers/2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "huggingface",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.41291",
+      "normalizedUrl": "https://huggingface.co/papers/2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "source": "huggingface",
+      "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.31967",
+      "normalizedUrl": "https://huggingface.co/papers/2612.31967",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "source": "huggingface",
+      "sentAt": "2026-12-25T22:48:46.659Z"
     }
   ]
 }
