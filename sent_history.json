@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:48:46.659Z",
+  "updatedAt": "2026-12-26T21:43:22.528Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -2100,6 +2100,111 @@
       "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
       "source": "huggingface",
       "sentAt": "2026-12-25T22:48:46.659Z"
+    },
+    {
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "normalizedUrl": "https://github.com/context-dot-dev/blood-browser",
+      "title": "context-dot-dev/blood-browser",
+      "source": "github",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "normalizedUrl": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "source": "github",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+      "normalizedUrl": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+      "title": "ThornMinister31/Lossless-Scaling-Desktop",
+      "source": "github",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://github.com/rysana-os/ftlc",
+      "normalizedUrl": "https://github.com/rysana-os/ftlc",
+      "title": "rysana-os/ftlc",
+      "source": "github",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "source": "official-blogs",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "normalizedUrl": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "title": "Nitro v3 on Vercel",
+      "source": "official-blogs",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "normalizedUrl": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "source": "official-blogs",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "normalizedUrl": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "source": "official-blogs",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51061881",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "source": "hackernews",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "normalizedUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "source": "hackernews",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "normalizedUrl": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "source": "hackernews",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "normalizedUrl": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "source": "hackernews",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.32186",
+      "normalizedUrl": "https://huggingface.co/papers/2612.32186",
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "source": "huggingface",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.35524",
+      "normalizedUrl": "https://huggingface.co/papers/2612.35524",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "source": "huggingface",
+      "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.39353",
+      "normalizedUrl": "https://huggingface.co/papers/2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "source": "huggingface",
+      "sentAt": "2026-12-26T21:43:22.528Z"
     }
   ]
 }
