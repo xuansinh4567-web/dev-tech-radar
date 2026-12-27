@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:43:22.528Z",
+  "updatedAt": "2026-12-27T22:11:10.420Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -2205,6 +2205,97 @@
       "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
       "source": "huggingface",
       "sentAt": "2026-12-26T21:43:22.528Z"
+    },
+    {
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "normalizedUrl": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "source": "github",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://github.com/jualatikah/rob",
+      "normalizedUrl": "https://github.com/jualatikah/rob",
+      "title": "jualatikah/rob",
+      "source": "github",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "normalizedUrl": "https://github.com/andrewtdiz/anime-pilot",
+      "title": "andrewtdiz/anime-pilot",
+      "source": "github",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://github.com/canaone-ca/canada-one",
+      "normalizedUrl": "https://github.com/canaone-ca/canada-one",
+      "title": "canaone-ca/canada-one",
+      "source": "github",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "normalizedUrl": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "title": "Auto Routing is now available on AI Gateway",
+      "source": "official-blogs",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "normalizedUrl": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "title": "Monitor delivery health for Vercel Drains",
+      "source": "official-blogs",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "normalizedUrl": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "source": "hackernews",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://eprint.iacr.org/2026/3595",
+      "normalizedUrl": "https://eprint.iacr.org/2026/3595",
+      "title": "New Collision Attacks on SHA-512",
+      "source": "hackernews",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "normalizedUrl": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source": "hackernews",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "normalizedUrl": "https://asahilinux.org/2026/12/progress-report-7-4",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "source": "hackernews",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.39578",
+      "normalizedUrl": "https://huggingface.co/papers/2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "source": "huggingface",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.41443",
+      "normalizedUrl": "https://huggingface.co/papers/2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "source": "huggingface",
+      "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.41368",
+      "normalizedUrl": "https://huggingface.co/papers/2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "source": "huggingface",
+      "sentAt": "2026-12-27T22:11:10.420Z"
     }
   ]
 }
