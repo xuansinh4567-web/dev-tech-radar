@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:11:10.420Z",
+  "updatedAt": "2026-12-29T01:48:39.754Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -2296,6 +2296,83 @@
       "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
       "source": "huggingface",
       "sentAt": "2026-12-27T22:11:10.420Z"
+    },
+    {
+      "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+      "normalizedUrl": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+      "title": "Lavenderbytreat/Lossless-Scaling-Desktop",
+      "source": "github",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://github.com/zhinea/tinydroid",
+      "normalizedUrl": "https://github.com/zhinea/tinydroid",
+      "title": "zhinea/tinydroid",
+      "source": "github",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "normalizedUrl": "https://github.com/farrashaykar/not-just-x",
+      "title": "farrashaykar/not-just-x",
+      "source": "github",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://github.com/EddizEge/nobody",
+      "normalizedUrl": "https://github.com/EddizEge/nobody",
+      "title": "EddizEge/nobody",
+      "source": "github",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "normalizedUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "hackernews",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51083345",
+      "title": "I'm Exhausted",
+      "source": "hackernews",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "normalizedUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://de-claude.net/",
+      "normalizedUrl": "https://de-claude.net/",
+      "title": "Time to DeClaude",
+      "source": "hackernews",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.41456",
+      "normalizedUrl": "https://huggingface.co/papers/2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "source": "huggingface",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.34357",
+      "normalizedUrl": "https://huggingface.co/papers/2612.34357",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "source": "huggingface",
+      "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.37610",
+      "normalizedUrl": "https://huggingface.co/papers/2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "source": "huggingface",
+      "sentAt": "2026-12-29T01:48:39.754Z"
     }
   ]
 }
