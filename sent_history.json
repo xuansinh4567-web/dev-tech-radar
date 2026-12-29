@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:48:39.754Z",
+  "updatedAt": "2026-12-29T23:31:48.075Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -2373,6 +2373,83 @@
       "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
       "source": "huggingface",
       "sentAt": "2026-12-29T01:48:39.754Z"
+    },
+    {
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "normalizedUrl": "https://github.com/andrew-babo/gflow4ai",
+      "title": "andrew-babo/gflow4ai",
+      "source": "github",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+      "normalizedUrl": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+      "title": "FogTsuchikage/Lossless-Scaling-Desktop",
+      "source": "github",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://github.com/anomalyco/switchblade",
+      "normalizedUrl": "https://github.com/anomalyco/switchblade",
+      "title": "anomalyco/switchblade",
+      "source": "github",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "normalizedUrl": "https://github.com/SandAI-org/MAGI-2",
+      "title": "SandAI-org/MAGI-2",
+      "source": "github",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "normalizedUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "hackernews",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "normalizedUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "Removing a fraud prevention test from Claude",
+      "source": "hackernews",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "normalizedUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "source": "hackernews",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://openuncensored.com",
+      "normalizedUrl": "https://openuncensored.com/",
+      "title": "OpenRouter for Uncensored Models",
+      "source": "hackernews",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.44721",
+      "normalizedUrl": "https://huggingface.co/papers/2612.44721",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "source": "huggingface",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.45387",
+      "normalizedUrl": "https://huggingface.co/papers/2612.45387",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "source": "huggingface",
+      "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.42213",
+      "normalizedUrl": "https://huggingface.co/papers/2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "source": "huggingface",
+      "sentAt": "2026-12-29T23:31:48.075Z"
     }
   ]
 }
