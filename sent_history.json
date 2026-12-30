@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:31:48.075Z",
+  "updatedAt": "2026-12-30T23:33:37.180Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -2450,6 +2450,83 @@
       "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
       "source": "huggingface",
       "sentAt": "2026-12-29T23:31:48.075Z"
+    },
+    {
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "normalizedUrl": "https://github.com/DeadInternetStudios/wet-pixels",
+      "title": "DeadInternetStudios/wet-pixels",
+      "source": "github",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+      "normalizedUrl": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+      "title": "Spynovastaple/Lossless-Scaling-Desktop",
+      "source": "github",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://github.com/AffPapa/Kaban",
+      "normalizedUrl": "https://github.com/AffPapa/Kaban",
+      "title": "AffPapa/Kaban",
+      "source": "github",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "normalizedUrl": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "source": "github",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "normalizedUrl": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "hackernews",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "normalizedUrl": "https://ladybird.org/posts/windows-alpha",
+      "title": "Ladybird is now available for Windows",
+      "source": "hackernews",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "normalizedUrl": "https://www.jonathanlhuang.com/llms",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "hackernews",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "normalizedUrl": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "source": "hackernews",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.45408",
+      "normalizedUrl": "https://huggingface.co/papers/2612.45408",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "source": "huggingface",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.45409",
+      "normalizedUrl": "https://huggingface.co/papers/2612.45409",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "source": "huggingface",
+      "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.44245",
+      "normalizedUrl": "https://huggingface.co/papers/2612.44245",
+      "title": "When Agents Can Rewrite Model Weights",
+      "source": "huggingface",
+      "sentAt": "2026-12-30T23:33:37.180Z"
     }
   ]
 }
