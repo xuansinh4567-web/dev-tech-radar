@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:33:37.180Z",
+  "updatedAt": "2026-12-31T23:29:25.936Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -2527,6 +2527,97 @@
       "title": "When Agents Can Rewrite Model Weights",
       "source": "huggingface",
       "sentAt": "2026-12-30T23:33:37.180Z"
+    },
+    {
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "normalizedUrl": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "title": "indahcajames65/wan-video-cost-comparison",
+      "source": "github",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "normalizedUrl": "https://github.com/xraymemory/shrooms.md",
+      "title": "xraymemory/shrooms.md",
+      "source": "github",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://github.com/colombo-77/Trapman",
+      "normalizedUrl": "https://github.com/colombo-77/Trapman",
+      "title": "colombo-77/Trapman",
+      "source": "github",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://github.com/anomalyco/bleed",
+      "normalizedUrl": "https://github.com/anomalyco/bleed",
+      "title": "anomalyco/bleed",
+      "source": "github",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "normalizedUrl": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "source": "official-blogs",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "normalizedUrl": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+      "source": "official-blogs",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "normalizedUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Claude Sift Beacon Evidence",
+      "source": "hackernews",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "normalizedUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "hackernews",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51130763",
+      "title": "Tell HN: Happy New Year",
+      "source": "hackernews",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "normalizedUrl": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "source": "hackernews",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.47164",
+      "normalizedUrl": "https://huggingface.co/papers/2612.47164",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "source": "huggingface",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.48994",
+      "normalizedUrl": "https://huggingface.co/papers/2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "source": "huggingface",
+      "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.45391",
+      "normalizedUrl": "https://huggingface.co/papers/2612.45391",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "source": "huggingface",
+      "sentAt": "2026-12-31T23:29:25.936Z"
     }
   ]
 }
