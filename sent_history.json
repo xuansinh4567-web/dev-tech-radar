@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:29:25.936Z",
+  "updatedAt": "2027-01-01T23:32:26.795Z",
   "items": [
     {
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -2618,6 +2618,90 @@
       "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
       "source": "huggingface",
       "sentAt": "2026-12-31T23:29:25.936Z"
+    },
+    {
+      "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+      "normalizedUrl": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+      "title": "Momentumicompact/Lossless-Scaling-Desktop",
+      "source": "github",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "normalizedUrl": "https://github.com/destacalestari56/wan-motion-review",
+      "title": "destacalestari56/wan-motion-review",
+      "source": "github",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "normalizedUrl": "https://github.com/yasirnoori/unslop-dashboard",
+      "title": "yasirnoori/unslop-dashboard",
+      "source": "github",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+      "normalizedUrl": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+      "title": "toyxyz/Anime-Character-AI-Guide",
+      "source": "github",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "normalizedUrl": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "title": "River-1-Base now available on AI Gateway",
+      "source": "official-blogs",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://github.com/openai/codex/issues/71902",
+      "normalizedUrl": "https://github.com/openai/codex/issues/71902",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "source": "hackernews",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "normalizedUrl": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+      "title": "localhost has automatic subdomains",
+      "source": "hackernews",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "normalizedUrl": "https://microsoft.github.io/TRELLIS.3",
+      "title": "TRELLIS.3",
+      "source": "hackernews",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "normalizedUrl": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "source": "hackernews",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.48821",
+      "normalizedUrl": "https://huggingface.co/papers/2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "source": "huggingface",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.48633",
+      "normalizedUrl": "https://huggingface.co/papers/2612.48633",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "source": "huggingface",
+      "sentAt": "2027-01-01T23:32:26.795Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.51192",
+      "normalizedUrl": "https://huggingface.co/papers/2612.51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "source": "huggingface",
+      "sentAt": "2027-01-01T23:32:26.795Z"
     }
   ]
 }
